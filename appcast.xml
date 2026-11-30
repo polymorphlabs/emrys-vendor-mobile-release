@@ -14,9 +14,9 @@
             <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
             <enclosure
                 url="https://github.com/polymorphlabs/emrys-vendor-mobile-release/releases/latest/download/emrys_vendor-macos.dmg"
-                sparkle:edSignature="QEEV684dehsq/eQsg2vpakeHk6DwVH+a89FsZTmMDKnp7E1dGF8yPzUv3toP6OGEM/Pc2ptudV/K+XWaT2zHDw=="
+                sparkle:edSignature="rT8X0uSOvPOgyjm5lgbTHIJUVJZgPq36mTLS75C8Kzpmjb3NUuvsyGRYceQs08NtgcyybBe8uIOYgddm2jPhCw=="
                 sparkle:os="macos"
-                length="55591744"
+                length="51425299"
                 type="application/octet-stream" />
         </item>
 
@@ -29,10 +29,10 @@
             <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
             <enclosure
                 url="https://github.com/polymorphlabs/emrys-vendor-mobile-release/releases/latest/download/emrys_vendor-windows.exe"
-                sparkle:dsaSignature="REPLACE_WITH_WINDOWS_SIGNATURE"
+                sparkle:dsaSignature="MD0CHQCh9ZPmrnfh/9mr9qGU92dKY6Bfk1cp4dLQvqKNAhw6JvS+evkzv1vPtQN0xHNpEb7ORJA4y1Vxm506"
                 sparkle:version="1.0.0+1"
                 sparkle:os="windows"
-                length="0"
+                length="35829940"
                 type="application/octet-stream" />
         </item>
 
