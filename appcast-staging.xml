@@ -7,13 +7,13 @@
         <item>
             <title>Version 1.0.5+28</title>
             <sparkle:releaseNotesLink>https://github.com/polymorphlabs/emrys-vendor-mobile-release/releases/tag/v1.0.5+28</sparkle:releaseNotesLink>
-            <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
+            <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
             <enclosure
                 url="https://github.com/polymorphlabs/emrys-vendor-mobile-release/releases/latest/download/emrys_vendor-windows-staging.exe"
-                sparkle:dsaSignature="MD0CHEAAEZTf/2UzCrjujcXyyf5QOSxBI0VwoOXZM1kCHQCTh/2nFW7NCL5vFYIzmHpYAtaMdyvb6aSFZCGp"
+                sparkle:dsaSignature="MDwCHBMLg4IyvuCkhbGIHzWtpxQSS5PuaiuHZdyXuikCHHk/DjrRUCSSK9K170p/VxBRm+WwJ677VojKU0c="
                 sparkle:version="1.0.5+28"
                 sparkle:os="windows"
-                length="35808064"
+                length="35832241"
                 type="application/octet-stream" />
         </item>
     </channel>
