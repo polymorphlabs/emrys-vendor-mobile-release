@@ -11,12 +11,12 @@
             <sparkle:version>28</sparkle:version>
             <sparkle:shortVersionString>1.0.5</sparkle:shortVersionString>
             <sparkle:releaseNotesLink>https://github.com/polymorphlabs/emrys-vendor-mobile-release/releases/tag/v1.0.5+28</sparkle:releaseNotesLink>
-            <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
+            <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
             <enclosure
                 url="https://github.com/polymorphlabs/emrys-vendor-mobile-release/releases/latest/download/emrys_vendor-macos.dmg"
-                sparkle:edSignature="iCEUZBAzwKgIkdLaABxAVBaEw8xloohWL2gcSXSMsf+gjSm7ezGQUhLHGcXuFKc9T4MJqA6E+vntzpFOFCUhBg=="
+                sparkle:edSignature="F35Le7SbIHt2N+j5wx7BvtwGlvqC4IjW43swcABU7D1wt3RzEX66Pal7xJ9P1lhtxG2dkrk7LGAsFjq/i3yMAA=="
                 sparkle:os="macos"
-                length="55543234"
+                length="55591122"
                 type="application/octet-stream" />
         </item>
 
@@ -26,7 +26,7 @@
         <item>
             <title>Version 1.0.5+28</title>
             <sparkle:releaseNotesLink>https://github.com/polymorphlabs/emrys-vendor-mobile-release/releases/tag/v1.0.5+28</sparkle:releaseNotesLink>
-            <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
+            <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
             <enclosure
                 url="https://github.com/polymorphlabs/emrys-vendor-mobile-release/releases/latest/download/emrys_vendor-windows.exe"
                 sparkle:dsaSignature="REPLACE_WITH_WINDOWS_SIGNATURE"
